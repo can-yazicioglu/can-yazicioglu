@@ -19,7 +19,7 @@ Second-year BSc (Hons) Computer Science undergraduate at the University of Manch
 - C. Yazıcıoğlu and M. Kayri. *Experimental Evaluation of Inventory-Based Network Segmentation for Devices That Cannot Run Security Software in Healthcare Organisations.* In preparation; intended submission to Computers & Security.
 - C. Yazıcıoğlu. *Can a Cryptographic Reverse Firewall Run in Hardware? Timing an Oblivious Transfer Firewall and Comparing Candidate Platforms.* Internal technical report, University of Manchester, November 2026, 40 pages.
 
-[Research details and limitations](https://canyazicioglu.com/research.html) · [Current CV (PDF)](https://canyazicioglu.com/Can_Yazicioglu_CV.pdf)
+[Research details and limitations](https://canyazicioglu.com/research.html)
 
 ## Selected work
 
